@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Electronic E-com</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and base */
+:root {
+    --cyan: #14d6f0;
+    --cyan-dark: #13c9e0;
+    --hero-bg: #4f8f93;
+    --card-bg: #dff9fc;
+    --text: #06131a;
+    --accent: #0bd0f0;
+    --pill-bg: rgba(0, 0, 0, 0.85);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    font-family: "Quicksand", Arial, sans-serif;
+    color: var(--text);
+    background: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Topbar */
+.topbar {
+    background: var(--cyan);
+    color: #041214;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.topbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: "Playfair Display", serif;
+    font-size: 28px
+}
+
+.logo-mark {
+    display: inline-flex;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.05);
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    max-width: 720px;
+    margin-left: 20px;
+}
+
+.search input {
+    width: 100%;
+    padding: 16px 24px;
+    border-radius: 40px;
+    border: 3px solid #000;
+    font-size: 20px;
+    outline: none;
+    background: white;
+}
+
+.search button {
+    margin-left: 10px;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+.actions img{
+  width:100px;
+}
+
+.pill {
+    border-radius: 12px;
+    padding: 10px 18px;
+    border: 2px solid #000;
+    background: transparent;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.pill.filled {
+    background: #000;
+    color: #fff;
+    border-radius: 14px;
+    padding: 12px 20px;
+    font-family: "Playfair Display", serif
+}
+
+.icon {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    margin-left: 6px;
+    cursor: pointer
+}
+
+/* main nav strip centered */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px
+    
+}
+
+.main-nav ul {
+    display: inline-flex;
+    gap: 40px;
+    background: #fff;
+    padding: 12px 32px;
+    border-radius: 2px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15)
+    
+}
+.main-nav li{
+  list-style: none;
+}
+
+.main-nav a {
+    color: #111;
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 8px 12px
+}
+        :root{
+  --soft-cyan: #dff8fb;
+  --accent: #08b8e6;
+  --panel-width: 420px;
+  --text: #0b0b0b;
+  --muted: #333;
+  --pill-radius: 18px;
+}
+
+/* Reset-ish */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Merriweather", serif;
+  color:var(--text);
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Top support bar */
+.support-bar{
+  background:var(--soft-cyan);
+  padding:22px 12px;
+  text-align:center;
+  border-bottom:4px solid rgba(0,0,0,0.03);
+}
+.support-bar h1{
+  margin:0;
+  font-size:32px;
+  letter-spacing:0.6px;
+  font-weight:700;
+}
+.support-icon{ color:var(--accent); margin-left:8px; font-size:26px }
+
+/* Page / CTA area */
+.page{ min-height:70vh; display:flex; align-items:center; justify-content:center }
+.center-area{ padding:80px 16px }
+
+/* Chat CTA button (center) */
+.chat-cta{
+  display:inline-flex;
+  align-items:center;
+  gap:20px;
+  background:var(--soft-cyan);
+  border:0;
+  padding:22px 44px;
+  border-radius:14px;
+  font-size:28px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.06);
+}
+.cta-icon{ font-size:34px; color:#002b30 }
+
+/* Overlay */
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.28);
+  opacity:0;
+  transition:opacity .22s ease;
+  z-index:998;
+}
+.overlay.visible{ opacity:1 }
+
+/* Help panel (modal) */
+.help-panel{
+  position:fixed;
+  left:50%;
+  top:4vh;
+  transform:translateX(-50%) translateY(-20px);
+  width:var(--panel-width);
+  max-width:calc(100% - 40px);
+  background:var(--soft-cyan);
+  border-radius:12px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  opacity:0;
+  pointer-events:none;
+  transition: transform .28s cubic-bezier(.2,.9,.2,1), opacity .22s;
+  z-index:999;
+  max-height:88vh;
+  overflow:auto;
+  -webkit-overflow-scrolling:touch;
+}
+
+/* open state */
+.help-panel.open{
+  transform:translateX(-50%) translateY(0);
+  opacity:1;
+  pointer-events:auto;
+}
+
+/* Inner */
+.panel-inner{ padding:22px 22px 28px; display:flex; flex-direction:column; gap:18px }
+
+/* header row */
+.panel-top{ display:flex; align-items:center; justify-content:space-between; gap:12px }
+.panel-top h2{ margin:0; font-size:30px; font-weight:700 }
+.close-btn{ background:transparent; border:0; font-size:20px; cursor:pointer }
+
+/* large vertical options (white rounded pills) */
+.options{ display:flex; flex-direction:column; gap:16px; padding-top:6px }
+.option{
+  background:#fff;
+  border:0;
+  padding:26px 18px;
+  border-radius:22px;
+  font-size:22px;
+  font-weight:700;
+  text-align:center;
+  cursor:pointer;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.03);
+  transition: transform .12s ease, box-shadow .12s;
+}
+.option:active{ transform:translateY(2px); box-shadow:0 3px 0 rgba(0,0,0,0.03) }
+
+/* features area (3 columns on larger screens) */
+.help-features{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  padding-top:4px;
+}
+.feature{ text-align:center; padding:8px }
+.icon{ display:block; margin:0 auto 8px }
+.feature h3{ margin:6px 0 6px; font-size:18px; font-weight:700 }
+.feature p{ margin:0; color:var(--muted); font-size:14px; line-height:1.6 }
+
+/* Responsive: full width bottom sheet on small screens */
+@media (max-width: 780px){
+  .help-panel{
+    left:50%;
+    top:auto;
+    bottom:0;
+    transform:translateX(-50%) translateY(120%);
+    width:calc(100% - 24px);
+    border-radius:12px 12px 0 0;
+    max-height:92vh;
+  }
+  .help-panel.open{ transform:translateX(-50%) translateY(0) }
+  .help-features{ grid-template-columns:1fr; }
+  .panel-inner{ padding:18px }
+  .panel-top h2{ font-size:26px }
+  .option{ font-size:18px; padding:18px 14px }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce){
+  .help-panel, .overlay { transition: none !important; }
+}
+:root{
+  --soft-cyan: #dff8fb;
+  --accent: #08b8e6;
+  --text: #0b0b0b;
+  --muted: #344;
+  --max-width: 1200px;
+}
+
+/* Reset-ish */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: "Merriweather", serif;
+  color:var(--text);
+  background:white;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+/* Section wrapper */
+.features-section{
+  background:var(--soft-cyan);
+  padding:56px 18px;
+}
+
+/* constrain width */
+.wrap{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:0 20px;
+}
+
+/* Optional small overline / title */
+.section-title{
+  text-align:center;
+  font-size:18px;
+  margin:0 0 28px;
+  letter-spacing:1px;
+  color:var(--muted);
+  text-transform:uppercase;
+}
+
+/* Grid layout */
+.features-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:40px;
+  align-items:start;
+  text-align:center;
+}
+
+/* Each feature */
+.feature{
+  padding:6px 18px;
+}
+
+/* SVG icon uses currentColor to pick up accent color */
+.feature-icon{
+  color:var(--accent); /* sets stroke/fill for svg elements that use currentColor */
+  display:block;
+  margin:0 auto 18px;
+  filter: drop-shadow(0 8px 12px rgba(0,0,0,0.06));
+}
+
+/* Titles and descriptions */
+.feature-title{
+  margin:6px 0 12px;
+  font-size:28px;
+  font-weight:700;
+  letter-spacing:0.4px;
+}
+
+.feature-desc{
+  margin:0 auto;
+  max-width:300px;
+  color:var(--muted);
+  font-size:18px;
+}
+
+/* small hover emphasis for pointer devices */
+@media (hover:hover) {
+  .feature:hover .feature-icon{ transform:translateY(-6px); transition:transform .18s ease; }
+  .feature:hover .feature-title{ color: #062b33; transition: color .18s; }
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 900px) {
+  .features-grid{ grid-template-columns: repeat(2, 1fr); gap:28px; }
+}
+
+@media (max-width: 560px) {
+  .features-grid{ grid-template-columns: 1fr; gap:22px; }
+  .feature-title{ font-size:22px; }
+  .feature-desc{ font-size:16px; max-width:100%; padding:0 12px; }
+  .feature-icon{ width:84px; height:auto; }
+}
+/* SUBSCRIBE */
+.subscribe{
+  background:var(--bg-pale);
+  padding:36px 20px;
+}
+.subscribe-sub{
+  text-align:center;
+  margin:6px 0 18px;
+  color:var(--muted);
+}
+.subscribe-form{
+  display:flex;
+  gap:14px;
+  justify-content:center;
+  margin-top:12px;
+}
+.subscribe-form input[type="email"]{
+  padding:12px 18px;
+  border-radius:18px;
+  border:1px solid rgba(2,10,12,0.06);
+  min-width:300px;
+  font-size:16px;
+  background:#fff;
+}
+.subscribe-btn{
+  background:var(--card-cyan);
+  border:none;
+  color:#fff;
+  padding:12px 26px;
+  border-radius:18px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(4,23,32,0.12);
+}
+
+/* FOOTER */
+.site-footer{
+  background:var(--bg-pale);
+  padding:var(--footer-pad) 20px 56px;
+  margin-top:18px;
+}
+.footer-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
+  padding:0 20px;
+}
+.footer-brand{
+  flex:1;
+}
+.logo-pill{
+  display:inline-block;
+  background:var(--card-cyan);
+  padding:14px 22px;
+  border-radius:12px;
+  font-family:"Playfair Display",serif;
+  color:#fff;
+  font-size:20px;
+  margin-bottom:16px;
+}
+.footer-brand p{
+  margin-top:6px;
+  color:var(--muted);
+  line-height:1.8;
+}
+
+/* footer nav columns */
+.footer-nav{
+  flex:1.4;
+  display:flex;
+  gap:48px;
+  justify-content:space-between;
+}
+.footer-nav h4{
+  font-family:"Playfair Display",serif;
+  margin-bottom:10px;
+}
+.footer-nav ul{
+  list-style:none;
+  color:var(--muted);
+}
+.footer-nav li{margin-bottom:8px}
+
+/* bottom row */
+.footer-bottom{
+  max-width:1200px;
+  margin:28px auto 0;
+  padding:18px 20px 0;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  justify-content:center;
+  flex-direction:column;
+}
+.social-pill{
+  display:inline-flex;
+  gap:16px;
+  padding:20px 28px;
+  border-radius:12px;
+  background:linear-gradient(180deg,#ffffff 0%, #cfeff8 100%);
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+.social-pill .s{
+  display:inline-flex;
+  width:30px;height:30px;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:transparent;
+  color:#2d3b4a;
+  font-weight:700;
+}
+.copyright{
+  margin-top:12px;
+  color:var(--muted);
+}
+
+/* Responsive */
+@media (max-width:1100px){
+  .features{grid-template-columns:repeat(2,1fr)}
+  .reviews-wrap{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{flex-direction:column;align-items:flex-start}
+  .footer-nav{width:100%;gap:28px;margin-top:16px}
+}
+@media (max-width:700px){
+  .features{grid-template-columns:repeat(1,1fr);padding:26px}
+  .feature figcaption{font-size:22px}
+  .reviews-wrap{grid-template-columns:1fr;padding:18px 12px;gap:18px}
+  .subscribe-form{flex-direction:column;align-items:center}
+  .subscribe-form input{min-width:260px}
+  .footer-nav{flex-direction:column;gap:20px}
+  .footer-bottom{padding-bottom:10px}
+}
+:root{
+  --bg-pale:#e9fbfd;   /* pale cyan background */
+  --card-cyan:#05d6f2; /* bright cyan for review cards */
+  --accent:#0ab7e0;    /* icon / accent color */
+  --text:#071014;
+  --muted:#234;
+  --footer-pad:48px;
+  --radius:18px;
+}
+    </style>
+</head>
+<body>
+       <!-- Top header / navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text"><strong>Electro</strong>Mart</span>
+      </div>
+
+      <form class="search" role="search" aria-label="Site search">
+        <input type="search" placeholder="Search" aria-label="Search">
+        <button title="Search" aria-label="Search button">🔍</button>
+      </form>
+
+      <div class="actions">
+        <button class="icon" aria-label="cart">🛒</button>
+        <button class="icon" aria-label="notifications">🔔</button>
+         <img src="image user profile 1.png" alt="Aatik image"> 
+          <span class="support">24/7</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"></a></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="categories.html"class="active">Categories</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+  <header class="support-header">
+    <div class="support-bar">
+      <h1>24/7 Customer Support <span class="support-icon" aria-hidden="true">❓</span></h1>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="center-area">
+      <button id="openChat" class="chat-cta" aria-haspopup="dialog" aria-controls="helpPanel">
+        <span class="cta-icon" aria-hidden="true">▦▦</span>
+        <span class="cta-text">Chat with us</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay" hidden></div>
+
+  <!-- Help panel (modal/dialog) -->
+  <aside id="helpPanel" class="help-panel" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="helpTitle">
+    <div class="panel-inner">
+      <header class="panel-top">
+        <h2 id="helpTitle">How may I help you ?</h2>
+        <button id="closeChat" class="close-btn" aria-label="Close">✕</button>
+      </header>
+
+      <nav class="options" aria-label="Common requests">
+        <button class="option">I need to return the item</button>
+        <button class="option">Get my bill or invoice</button>
+        <button class="option">Check warranty</button>
+        <button class="option">Something else</button>
+        <button class="option">Call Agent</button>
+      </nav>
+</section>
+    </div>
+  </aside>
+
+  <script>
+    // Minimal accessible behavior for opening/closing the help panel.
+    (function () {
+      const openBtn = document.getElementById('openChat');
+      const closeBtn = document.getElementById('closeChat');
+      const panel = document.getElementById('helpPanel');
+      const overlay = document.getElementById('overlay');
+      const firstOption = panel.querySelector('.option');
+
+      function openPanel() {
+        panel.classList.add('open');
+        panel.setAttribute('aria-hidden', 'false');
+        overlay.hidden = false;
+        overlay.classList.add('visible');
+        document.body.style.overflow = 'hidden';
+        // focus first actionable element inside panel
+        firstOption?.focus();
+      }
+
+      function closePanel() {
+        panel.classList.remove('open');
+        panel.setAttribute('aria-hidden', 'true');
+        overlay.classList.remove('visible');
+        setTimeout(() => overlay.hidden = true, 200);
+        document.body.style.overflow = '';
+        openBtn.focus();
+      }
+
+      openBtn.addEventListener('click', openPanel);
+      closeBtn.addEventListener('click', closePanel);
+      overlay.addEventListener('click', closePanel);
+
+      // close on Escape
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && panel.classList.contains('open')) {
+          closePanel();
+        }
+      });
+
+      // simple focus trap inside the panel (Tab looping)
+      panel.addEventListener('keydown', (e) => {
+        if (e.key !== 'Tab') return;
+        const focusable = panel.querySelectorAll('button, [href], input, textarea, select, [tabindex]:not([tabindex="-1"])');
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      });
+
+      // Optional: connect example quick-action clicks to close panel and log action
+      panel.querySelectorAll('.option').forEach(btn => {
+        btn.addEventListener('click', () => {
+          // In a real app you'd open a form or route here.
+          console.log('Selected:', btn.textContent.trim());
+          closePanel();
+        });
+      });
+    }());
+  </script>
+  <main class="features-section" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <h2 id="featuresTitle" class="section-title">Support options</h2>
+
+      <div class="features-grid" role="list">
+        <article class="feature" role="listitem" aria-labelledby="f1">
+          <svg class="feature-icon" viewBox="0 0 64 64" width="96" height="96" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M36 10H18a2 2 0 0 0-2 2v22a6 6 0 0 0 6 6h20a6 6 0 0 0 6-6V20L36 10z"/>
+              <path d="M12 36l6 0" />
+              <path d="M20 44v6h24" />
+              <path d="M14 30l6-6" />
+            </g>
+          </svg>
+
+          <h3 id="f1" class="feature-title">Return & Refunds</h3>
+          <p class="feature-desc">Request a return and view the Refund policy</p>
+        </article>
+
+        <article class="feature" role="listitem" aria-labelledby="f2">
+          <svg class="feature-icon" viewBox="0 0 64 64" width="96" height="96" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M8 40h34l8-18H18" />
+              <circle cx="20" cy="50" r="3" fill="currentColor" stroke="none"/>
+              <circle cx="46" cy="50" r="3" fill="currentColor" stroke="none"/>
+              <path d="M48 18l8-6" />
+            </g>
+          </svg>
+
+          <h3 id="f2" class="feature-title">Track order</h3>
+          <p class="feature-desc">Track your order status in real time</p>
+        </article>
+
+        <article class="feature" role="listitem" aria-labelledby="f3">
+          <svg class="feature-icon" viewBox="0 0 64 64" width="96" height="96" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M8 40a4 4 0 0 0 4 4h8l4 6 4-6h8a4 4 0 0 0 4-4V28a4 4 0 0 0-4-4H12a4 4 0 0 0-4 4z" />
+              <path d="M42 20l10-6" />
+            </g>
+          </svg>
+
+          <h3 id="f3" class="feature-title">Contact Us</h3>
+          <p class="feature-desc">Get in touch with our customer support team</p>
+        </article>
+      </div>
+    </div>
+  </main>
+   <!-- SUBSCRIBE -->
+  <section class="subscribe">
+    <h2 class="section-title">Subscribe</h2>
+    <p class="subscribe-sub">Get the latest deals &amp; update straight to your inbox</p>
+
+    <form class="subscribe-form" action="#" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email" required>
+      <button class="subscribe-btn">Subscribe</button>
+    </form>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-pill">
+          <span class="logo-text"><strong>Electro</strong>Mart</span>
+        </div>
+        <p>Powering Your Life<br>One Gadget at a Time</p>
+      </div>
+
+      <nav class="footer-nav">
+        <div>
+          <h4>ABOUT</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Our Services</li>
+            <li>Contact</li>
+            <li>Terms &amp; Condition</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CATEGORY</h4>
+          <ul>
+            <li>Smartphone</li>
+            <li>Televisions</li>
+            <li>Laptops</li>
+            <li>Mobiles</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CONTACT US</h4>
+          <ul class="contact-list">
+            <li>Any town, USA 12345</li>
+            <li>info@example.com</li>
+            <li>(123) 456-7890</li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-pill" aria-hidden="true">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Electro Mart. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+    
+</body>
+</html>

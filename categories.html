@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Electronic E-com</title>
+      <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <!-- Top header / navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text"><strong>Electro</strong>Mart</span>
+      </div>
+
+      <form class="search" role="search" aria-label="Site search">
+        <input type="search" placeholder="Search" aria-label="Search">
+        <button title="Search" aria-label="Search button">🔍</button>
+      </form>
+
+      <div class="actions">
+        <button class="icon" aria-label="cart">🛒</button>
+        <button class="icon" aria-label="notifications">🔔</button>
+         <img src="image user profile 1.png" alt="Aatik image"> 
+          <span class="support">24/7</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"></a></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="categories.html"class="active">Categories</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+   <main class="page">
+    <header class="page-header">
+      <h1>Product categories</h1>
+    </header>
+
+    <!-- big white panel with filter / title / sort -->
+    <section class="panel">
+      <div class="panel-row controls">
+        <button class="control-btn" aria-label="Filter">
+          <!-- filter icon -->
+          <svg width="22" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 5h18M6 12h12M10 19h4" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Filter</span>
+        </button>
+
+        <div class="panel-title">
+          <span class="panel-title-icon" aria-hidden="true">▣</span>
+          <span>Categories</span>
+        </div>
+
+        <button class="control-btn" aria-label="Sort">
+          <!-- sort icon -->
+          <svg width="22" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6h12M9 12h6M12 18h0" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Sort</span>
+        </button>
+      </div>
+
+      <!-- categories row with large centered images and floating cyan labels -->
+      <div class="categories-row">
+        <div class="category">
+          <img src="Laptob.png" alt="Laptop">
+          <div class="cat-label">Laptops</div>
+        </div>
+
+        <div class="category">
+          <img src="Mobile combo set.png" alt="Smartphones">
+          <div class="cat-label">Smartphones</div>
+        </div>
+
+        <div class="category">
+          <img src="apple watch.png" alt="Smartwatches">
+          <div class="cat-label">Smartwatches</div>
+        </div>
+
+        <div class="category">
+          <img src="Accessories.png" alt="Accessories">
+          <div class="cat-label">Accessories</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- product grid area with cyan background -->
+    <section class="products-section">
+      <div class="products-grid">
+        <!-- product card (repeated) -->
+        <article class="product-card">
+          <img class="product-img" src="Iphone 2.png" alt="phone">
+          <h3 class="product-name">iphone</h3>
+          <div class="stars" aria-hidden="true">
+            ★★★★★
+          </div>
+          <div class="price">$899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Iphone 2.png" alt="phone">
+          <h3 class="product-name">iphone</h3>
+          <div class="stars" aria-hidden="true">
+            ★★★★★
+          </div>
+          <div class="price">$899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+        
+
+        <article class="product-card">
+          <img class="product-img" src="Iphone 2.png" alt="phone">
+          <h3 class="product-name">iphone</h3>
+          <div class="stars" aria-hidden="true">
+            ★★★★★
+          </div>
+          <div class="price">$899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Iphone 2.png" alt="phone">
+          <h3 class="product-name">iphone</h3>
+          <div class="stars" aria-hidden="true">
+            ★★★★★
+          </div>
+          <div class="price">$899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+      </div>
+      <hr>
+
+      <!-- second products grid (laptops) -->
+      <div class="products-grid">
+        <article class="product-card">
+          <img class="product-img" src="Laptob.png" alt="laptop">
+          <h3 class="product-name">Macbook air</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $1000</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Laptob.png" alt="laptop">
+          <h3 class="product-name">Macbook air</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $1000</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Laptob.png" alt="laptop">
+          <h3 class="product-name">Macbook air</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $1000</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Laptob.png" alt="laptop">
+          <h3 class="product-name">Macbook air</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $1000</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+      </div>
+      <hr>
+
+      <!-- third products grid (accessories) -->
+      <div class="products-grid">
+        <article class="product-card">
+          <img class="product-img" src="Accessories.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Accessories.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Accessories.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="Accessories.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+      </div>
+      <hr>
+        <!-- third products grid (accessories) -->
+      <div class="products-grid">
+        <article class="product-card">
+          <img class="product-img" src="apple watch.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="apple watch.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="apple watch.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+
+        <article class="product-card">
+          <img class="product-img" src="apple watch.png" alt="accessories">
+          <h3 class="product-name">Accessories</h3>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <div class="price"><span class="cart">🛒</span> $899</div>
+          <button class="buy-btn">Buy Now</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <!-- SUBSCRIBE -->
+  <section class="subscribe">
+    <h2 class="section-title">Subscribe</h2>
+    <p class="subscribe-sub">Get the latest deals &amp; update straight to your inbox</p>
+
+    <form class="subscribe-form" action="#" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email" required>
+      <button class="subscribe-btn">Subscribe</button>
+    </form>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-pill">
+          <span class="logo-text"><strong>Electro</strong>Mart</span>
+        </div>
+        <p>Powering Your Life<br>One Gadget at a Time</p>
+      </div>
+
+      <nav class="footer-nav">
+        <div>
+          <h4>ABOUT</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Our Services</li>
+            <li>Contact</li>
+            <li>Terms &amp; Condition</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CATEGORY</h4>
+          <ul>
+            <li>Smartphone</li>
+            <li>Televisions</li>
+            <li>Laptops</li>
+            <li>Mobiles</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CONTACT US</h4>
+          <ul class="contact-list">
+            <li>Any town, USA 12345</li>
+            <li>info@example.com</li>
+            <li>(123) 456-7890</li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-pill" aria-hidden="true">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Electro Mart. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+    
+</body>
+</html>

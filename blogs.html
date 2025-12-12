@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Electronic E-com</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+        <!-- Top header / navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text"><strong>Electro</strong>Mart</span>
+      </div>
+
+      <form class="search" role="search" aria-label="Site search">
+        <input type="search" placeholder="Search" aria-label="Search">
+        <button title="Search" aria-label="Search button">🔍</button>
+      </form>
+
+      <div class="actions">
+        <button class="icon" aria-label="cart">🛒</button>
+        <button class="icon" aria-label="notifications">🔔</button>
+         <img src="image user profile 1.png" alt="Aatik image"> 
+          <span class="support">24/7</span>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"></a></li>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="blogs.html"class="active">Blogs</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="wrap">
+    <header>
+      <h1>Blog Cards</h1>
+    </header>
+
+    <main class="grid">
+      <!-- Left sidebar -->
+      <aside class="sidebar left">
+        <section class="widget">
+          <h2>Popular Posts</h2>
+          <ul class="list posts">
+            <li>Upcoming Flagship Phones</li>
+            <li>How to Extend Your Laptop's Battery Life</li>
+            <li>Smart Home Devices Worth Investing In</li>
+          </ul>
+        </section>
+
+        <section class="widget">
+          <h2>Categories</h2>
+          <ul class="list categories">
+            <li>Smartphones</li>
+            <li>Laptops</li>
+            <li>Wearables</li>
+            <li>Home Appliances</li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Center content -->
+      <section class="content">
+        <div class="hero-title">
+          <!-- visually centered page title -->
+        </div>
+
+        <div class="hero-card" aria-hidden="false">
+          <!-- Replace the src with your device image -->
+          <img src="Mobile combo set.png" alt="device showcase" />
+        </div>
+
+        <article class="post">
+          <h3 class="category">[Category] Laptops</h3>
+          <h4 class="post-title">Title: Laptop Buying Guide: Key Features to Consider</h4>
+          <p class="snippet">Snippet: From processor to battery – here’s what matters.</p>
+        </article>
+      </section>
+
+      <!-- Right sidebar -->
+      <aside class="sidebar right">
+        <div class="card">
+          <h3>[Category] Gaming</h3>
+          <p><strong>Title:</strong> Exploring the Latest Gaming Consoles</p>
+          <p><strong>Snippet:</strong> PS5 vs Xbox vs Switch</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <!-- SUBSCRIBE -->
+  <section class="subscribe">
+    <h2 class="section-title">Subscribe</h2>
+    <p class="subscribe-sub">Get the latest deals &amp; update straight to your inbox</p>
+
+    <form class="subscribe-form" action="#" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email" required>
+      <button class="subscribe-btn">Subscribe</button>
+    </form>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo-pill">
+          <span class="logo-text"><strong>Electro</strong>Mart</span>
+        </div>
+        <p>Powering Your Life<br>One Gadget at a Time</p>
+      </div>
+
+      <nav class="footer-nav">
+        <div>
+          <h4>ABOUT</h4>
+          <ul>
+            <li>About Us</li>
+            <li>Our Services</li>
+            <li>Contact</li>
+            <li>Terms &amp; Condition</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CATEGORY</h4>
+          <ul>
+            <li>Smartphone</li>
+            <li>Televisions</li>
+            <li>Laptops</li>
+            <li>Mobiles</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>CONTACT US</h4>
+          <ul class="contact-list">
+            <li>Any town, USA 12345</li>
+            <li>info@example.com</li>
+            <li>(123) 456-7890</li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="social-pill" aria-hidden="true">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Electro Mart. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+    
+</body>
+</html>
